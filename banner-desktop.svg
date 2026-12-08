@@ -32,19 +32,19 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -52,7 +52,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 27 repositories
+                            Contributed to 28 repositories
                         </div>
                     </section>
                 </div>
@@ -141,7 +141,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                             </svg>
-                            Starred 394 repositories
+                            Starred 396 repositories
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -159,7 +159,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            52 Repositories
+                            53 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -553,7 +553,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~2.02
+                            Average per day at ~2.01
                         </div>
                     </section>
                 </div>
@@ -2503,13 +2503,18 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 7 Dec 2026, 12:46:54 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 8 Dec 2026, 16:44:52 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
@@ -2545,8 +2550,8 @@
                         <div class="category column">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge high">
                                 <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="329 329"/>
-                                <text x="60" y="60" dominant-baseline="central">100</text>
+                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="309.26 329"/>
+                                <text x="60" y="60" dominant-baseline="central">94</text>
                             </svg>
                             <span class="title">Performance</span>
                         </div>
@@ -2567,10 +2572,10 @@
                             <span class="title">Best Practices</span>
                         </div>
                         <div class="category column">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge average">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge high">
                                 <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="269.78 329"/>
-                                <text x="60" y="60" dominant-baseline="central">82</text>
+                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="296.1 329"/>
+                                <text x="60" y="60" dominant-baseline="central">90</text>
                             </svg>
                             <span class="title">SEO</span>
                         </div>
@@ -2743,7 +2748,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #2A56FB">Your fortune: Better not tell you now</b>
+                            <b style="color: #7FEC11">Your fortune: Bad Luck</b>
                         </div>
                     </section>
                 </div>
@@ -2869,15 +2874,15 @@
                     </h2>
                     <div class="medias largeable-flex-wrap">
                         <div class="media largeable-width-half">
-                            <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAHAAAAwACAwEAAAAAAAAAAAAAAQIHBAYAAwUI/8QAKRAAAQMCBgICAgMBAAAAAAAAAQACAwQRBQYSITFRIkEHYTJxE1KBwf/EABoBAQACAwEAAAAAAAAAAAAAAAQDBQECBgD/xAAlEQABAwQCAQQDAAAAAAAAAAABAAIDBBEhMQUSQQYTUWEikcH/2gAMAwEAAhEDEQA/APnQu8bBDUNFnJSQTvsmhikqH6YRqStbRmtLjYJCTa4QB1DblbjhGS31UYlmDmttcr1JMqUELLvJFvd0R1dE02vlX8HputlZ36gD7U6Dib2IQDgTYDdbPimBUgBNJICerrW6mnmgJD22HaRHK2QYVdVUEtK60gS7rl9KQHVwUD+1MiJ78nkjhUP4dy6MbxKSSUeMYvf0VOhb+M77H32qF8RZwgy5iL4cQsynlAAd0hV4kMDvbGU/inMZUtLzj+qz1+HxU8Lo6dgGkWKiPyFiktPWmlhdYH8rdK04tmzLzaN9Q2tjd43sCvnDNuJtxjHJ6tg0sPi37sqbiIXPk7PbgLreY5L26L2mO/JxH68rzo6qYO1CR3+lZElc+oZomIt3ZefyN9kDa3srpOg3ZcUJ5AC2+DtM5paTbhc9J7l7R9Lr4O62C0IHhODYf8QDXPPFyi7m/pchkMcmsjxXgNKPxhAveWkGRxHV0l9tjusx1I+Zplp2kjkrFfG4HzaQQs9CPCyHXO8pqWJ1TUx07fyebBWbLnxpRy4dG+pJdKRflTTJlG+fGYXhhcyM6ibK/wCE1xZFGw+Ab7KvuKpA+J0pbf4uq2uqHNIawqNZ+yW/L7zNSkmB3IPpaNyB17Patny5ikNThssYcA7TYfairWnxAG3XSDyULI5rMFsZCXRSOkju5PpsgV2WQIQy1IAXdRVr6WQFu7elsdDi+HVBDayFo/QstV0pQ3e4IUkcz49a+CopIGyb39KtUeM4JQRA0oYDbdYGKZ5gY0imB1fRU1Ad/chHT2E88tN16sACMzjYwbkkrNxbEqnE5S+V5Lb3ssK99mg3RbcbAJgPVwCq49nns45KsGtDRZoX/9k=" alt="" />
+                            <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAHQAAAQQDAQEAAAAAAAAAAAAAAAEFBwgCAwQGCf/EADIQAAEDAwMCAwUIAwAAAAAAAAECAwQABREGEiExQQcTUQgiMmFxFBgjJDRCgaEWUmL/xAAaAQEAAgMBAAAAAAAAAAAAAAAABAUBAgYD/8QAIhEAAQMEAgIDAAAAAAAAAAAAAAECAwQREjEFExQhQbHw/9oADAMBAAIRAxEAPwCs94uT1yleY/gYHYVwb1HuKF/Fk0nBI4wKAXeaN5pMUYoBd5PWjeegpDyqgAqVhIoDILwoc8+tdNunOQpaHm8FSTnpU/8AhZoqPa7AJNxjNOTXxuIdSFDYeRjNN3izLtdlthYjw4olPjakJbAKfnVanJNfN1Mbcj+Rd+KJchS0phqu0YXHd9hKwHSk4OPrVr7H7OWkbxaYs6HOddaeQF7kunuM4qojhyok8/SrCez/AOJ9+05Ynreq3P3O3JJLWzqhRPOSe1WRIJG+7Bprb+okbvXzDSH2YNNc/mn8dvxDXTcPHedAhOSpOmpiGm+VEkcVLuh7zK1DpyNcpsFyE4+NyWnOu3saAhn7r+ms/qZGPXzDUbjw1sELX6mbOtciBBwpTylbkrV0Kf4qxnjBq1Wn7GmDbzm73ElmNj9ivUioysduFuhJb3BTrh8x1X/Z5V/dVfJ1fTHg3akaolwbZNmy6zY9qtj0uSoJjMo5HTjtiqq6uvz2ob8/MfOU52tgdAkdKkDxu1f9rkCzQVnyWzl1QPCs9qiVHChx07eta8VSdTe1+1+jFNFimSnZa7e7dLkzEjj8RxWPlVk9MWpmy2dqJFRswMrJ/wBu9Rj4Xx7dbgufMkNokr9xKF9RjuKkGfdxO+z2ywvJeus9flMpTzg+tW6EkftGWV3XWtGmAc2W2kOyFH4X+xQPoasdcp0Kw2Z2XKWliFEaySeiUjgUzeHGlI2kNMR7fHTh5Q819Z5JWrlXPpmol8atbwbtqNnSrc5tqFHw5Nczw4k/s+oNeUr0jar1+A5cUuNcaTK1Rf5epLnlIWfKjNK6JQk+6sDtkU0+JmqUabsLq0LAmyAUND0PrTl/k2n4kYbbiylppO1Iz2HSq4a+1I9qa/vynFfhJOxtPbA7gVz1PA+tqFklT0n5EIEbFlfk7R5yS8uQ8t51RU44oqJPqawT8YoPShPxiul0WBsW64lQHmrI+Rq3nsqeHCrdbVaovKfzj/ux23eS2B0UPqKqZNhv2+Slt5vYpPvJCh1r28Txh1jEitx401ttptIQEhHQD+aAuZ41a+Y0Ho9+V5qBcX0lEVJ/cv6V8+rhcJM+fJmSXll95ZcUdx5JOcU7at1de9WPIdvclTxb+Edk/PFMGDwCOB/dABecUMKcWR6FVY5o2qo2qoA7nB4oTwoc5owccA1vhxnZMhDTCCpZNAf/2Q==" alt="" />
                             <div class="about">
-                                <div class="name">A Dance of Fire and Ice</div>
+                                <div class="name">WRC 7</div>
                                 <div class="infos">
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
                                         </svg>
-                                        Indie
+                                        Racing
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -2885,7 +2890,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
                                         </svg>
-                                        57 hours played
+                                        19 hours played
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -2893,7 +2898,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
                                         </svg>
-                                        Last played on 23 Nov 2026
+                                        Last played on 7 Dec 2026
                                     </div>
                                 </div>
                                 <div class="achievements">
@@ -2902,32 +2907,32 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                                 <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
                                             </svg>
-                                            9 / 47 achievements unlocked
+                                            3 / 41 achievements unlocked
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABQYHAAIE/8QAMBAAAQIFAwIEAwkAAAAAAAAAAQIRAAMEBQYSIUETIhQyUWExgrEVIyRCVHKDk9H/xAAXAQADAQAAAAAAAAAAAAAAAAAAAgME/8QAHBEAAgMAAwEAAAAAAAAAAAAAAREAAgMSEyGB/9oADAMBAAIRAxEAPwCSYNilGbbJr7hITUTp41oRMDpQnjbkn3hzl2q2hTChodfp0kP9I58SQRjltAPf4ZLH307QZ+78P00t5WCPzam9Pi78wlKc/TMmmhBg1dpt5Pdb6M/wJ/yE7OsVovs2dXW6QinnyBrWmWGStPO3BHx2iizUh9JIK23AMBsjYWC5Eh/w8zb5TERZW8MoDYJzXF1PYLcpmenl7fKINievSQg9+kgH3baJphGX0km3SaC5zRJXJGlExQ7VJ4BPBENoyK0FLi5Un9ogtUgmCVmoZX0TTdgS7dpHn1fV3gRlatOP3PV+nW7ftjF5JaUbm5Ub8nqJeEzOstpaihXQWyZ1jNDTJqfKE+g9SYTPMgy+mnYgH9n/2Q==" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQcAAwYE/8QAKBAAAQMDBAEDBQEAAAAAAAAAAQIDBAUGEQASITETFEFRBxUiQnFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBI0qn1W4Lhep1NdeXJUX3QC6oDa2FLV7/CTqqvxHqPKajfeWZrxaS46YchTiGlHnxlfSlAd7cgHjJ1uLLbiQbcrdy0yG1MrtKdktyES8+BphwYQ7jpSgQtAR7lfPA0Z+jFu2/eFOXFr1Oaf9OXVuvNLLL3lKwU5UntCkLVgdAt8agV1AiPViU7G+8Mwng0pxozJCm0OqHPjC+kqI63YBPGRq6q0+q2/cLNPqTryJKSw6QHVEbXEpWn3+FDTL+slvW9aFP9LQaa2z5w0pt95Zee828lQSpXSUto5A4JcGdB70aiT7coly1OG1DrtVdjNx0RM+B1hsYW7jpKiShBR7FHHB0HXYUyjVuC9b1Tp8qOoSFuvyYqVeKc20HFoaeCf3BVwffaB3jQGxG6vaV1W4+JUaNHrEVL7hkPhppcdSiFBajwFDbuH+4x3oJSq5cdt1KY5QpdRglxxW8NJVtX+RxlJBB/uNS4a7VbiiRE1iI4/MiI8LUoIUg+PJJSpAG0nJzuwD850B2/m6vdl03E96yNLi0aKuQ0YzwdaTGCgEhBHBUdwUffIOetHL9l0aiQWbepdPlSFKfQ7Hkykq8cFt0NrW0yFfuSnk+24jvOsNb1dqtuxJaaPEcYmS0Fl2UUKWfHkEJSgjaDkZ3YJ+MalUrlyXJUobldl1GcW3E7A6lW1H5DOEgAD+40H//Z" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>World 6 Complete</div>
-                                                <div class="unlocked">31 Aug 2025</div>
+                                                <div>Upstart</div>
+                                                <div class="unlocked">26 Aug 2026</div>
                                             </div>
-                                            <div class="description">Finish World 6</div>
+                                            <div class="description">Won your first Stage in solo mode</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABAYDBQcC/8QALBAAAgECBgEDAgcBAAAAAAAAAQIDBAUABhESITFBByLRExUUI1FhY3KRlP/EABYBAQEBAAAAAAAAAAAAAAAAAAAEAf/EABYRAQEBAAAAAAAAAAAAAAAAAAECAP/aAAwDAQACEQMRAD8AzP07ybQfaKe43OnSpqKgb0SQapGvjjyT3zh9S0W4c/bqL/nT4wDlGLXKNrUsQTSJ7l4I9uLOCnk/D0s0O93IDOplIDAj9+O9MXRIGmpV0ElrtoI30FDr41gT4wkeoeTqB7RUXC2U0dLU06mR1iG1JFHfHQI74w9VkE07SMaZQTHs9zK3njT/AE4FvrI+Wbg4BKmkk0B/ocKkTJUdxldmOVraVUbjSR6Kf12DB4qZ0hVI45Yo1UKGCBm1A6054184zz08zrQx2qC23WdaeanGyOR+FdPHPgjrDwt+tLKGFyotD0frr84yLExEcaJJkDfWaZ/ywTtjHBOnRHenOK3Me2HKtxADBVpJB7ux7D3iZ8wWqMatc6IAfzr84RPUbOlHLbJbbap1qJJxtklQ6qi+Rr5J6wuwMmVd/9k=" alt="" />
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAwYHBAII/8QALRAAAQMCBAIKAwEAAAAAAAAAAgEDBAURAAYSFCExByQzQ1FSVGGT0RMVQXP/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/APP82VI3sjrD/an3heZffAd1I9S/8pfeKHkno/dq9aOZWmz/AFIOayZjOtk+6hCZgqBqRUCwqqrztwTxRs6UMoRpWVW3oNPiwapSmkJGo9NOIUpgGw/OZotxUhMrpYlXShpxtiCIbuR6l/5S+8GhSpO9j9Yf7UO8LzJ74tXRflCPFyq49Np8WdVKq0pK1IppyyisG2e3IU4AhEY3W5X0qCcL4U879HzlIrQTKK2SUo3NYsSXWxfaQRAzVQ1KqhY0VF524L4qHOVc8x6ZSajSa0Uh1lk31gtjGafBFcWxoQna3DVZUVLay54yxMxSq1ml/MUtVh0mkEU0IbLio2BES6GRReauGtiXw1ryS2E2bFkb2R1d/tT7svMvtgO1k+nf+MvrAPEvMMqiZpYzFEVZlKqxDNOI+aq2aiSa2TRORNmlhX+JoXktsas1Z4j1Sk06k0VZDTDxsLOAo7TAKTa2BBEOfC11VVvoHgmJ7tZPLbv2/wAy+sGhRZG9j9Xf7UO7LzJ7YD//2Q==" alt="" />
                                         <div>
                                             <div class="name">
-                                                <div>World 5 Complete</div>
-                                                <div class="unlocked">31 Aug 2025</div>
+                                                <div>Newcomer</div>
+                                                <div class="unlocked">29 Jul 2024</div>
                                             </div>
-                                            <div class="description">Finish World 5</div>
+                                            <div class="description">Completed your first Stage in solo mode</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
                                         <div>
-                                            <div class="description ellipsis">+7 others...</div>
+                                            <div class="description ellipsis">+1 other...</div>
                                         </div>
                                     </div>
                                 </div>
